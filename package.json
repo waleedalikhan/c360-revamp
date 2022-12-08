@@ -4,8 +4,8 @@
   "description": "TailwindCSS Standalone app",
   "main": "index.js",
   "scripts": {
-    "dev": "tailwindcss -i tailwind.css -o src/assets/css/style.css --watch",
-    "build": "tailwindcss -i tailwind.css -o src/assets/css/style.css --minify"
+    "dev": "node init && tailwindcss -i tailwind.css -o src/assets/css/style.css --watch",
+    "build": "node init && tailwindcss -i tailwind.css -o src/assets/css/style.css --minify"
   },
   "author": "Maratib Ali Khan",
   "license": "ISC",
